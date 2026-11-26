@@ -5,6 +5,7 @@ All notable changes to **AgentCare** will be documented in this file.
 ## [v0.1.0] - 2026-11-26
 
 ### Added
+
 - Initialized Expo SDK 57 + TypeScript + Expo Router project structure.
 - Configured Android native settings (`com.agentcare.app`, permissions, plugins) and generated `android/` Gradle project via `expo prebuild`.
 - Added core TypeScript schemas (`src/types/health.ts`), theme (`src/constants/theme.ts`), and `AppContext` (`src/context/AppContext.tsx`).

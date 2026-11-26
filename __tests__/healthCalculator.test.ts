@@ -62,15 +62,19 @@ describe('sheetExportService', () => {
       ],
     };
 
-    const csv = buildProtocolSheetCsv(protocol, ['2026-11-26'], [
-      {
-        id: 'c1',
-        protocolId: 'p1',
-        itemId: 'i1',
-        date: '2026-11-26',
-        completed: true,
-      },
-    ]);
+    const csv = buildProtocolSheetCsv(
+      protocol,
+      ['2026-11-26'],
+      [
+        {
+          id: 'c1',
+          protocolId: 'p1',
+          itemId: 'i1',
+          date: '2026-11-26',
+          completed: true,
+        },
+      ]
+    );
 
     expect(csv.startsWith(UTF8_BOM)).toBe(true);
     expect(csv).toContain('Vitamin D3');

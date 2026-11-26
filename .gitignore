@@ -42,3 +42,6 @@ yarn-error.*
 
 # IDE
 .idea/
+
+# Antigravity local customizations & MCP tokens
+.agents/

@@ -6,7 +6,8 @@ export default function ProtocolScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>Phác đồ & Bảng Sheet</Text>
       <Text style={styles.subtitle}>
-        Sẵn sàng triển khai checklist Hôm nay, Bảng Sheet Tuần, Nhắc nhở Android và Xuất CSV UTF-8 BOM.
+        Sẵn sàng triển khai checklist Hôm nay, Bảng Sheet Tuần, Nhắc nhở Android và Xuất
+        CSV UTF-8 BOM.
       </Text>
     </View>
   );

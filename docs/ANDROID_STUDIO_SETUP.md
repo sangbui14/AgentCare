@@ -28,6 +28,7 @@ npx expo prebuild --platform android
 ```
 
 Lệnh này sẽ tạo thư mục `android/` chuẩn Gradle với:
+
 - Package ID: `com.agentcare.app`
 - Quyền hệ thống: `CAMERA`, `READ_MEDIA_IMAGES`, `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE`.
 
@@ -51,6 +52,7 @@ cd android
 ```
 
 Hoặc bản debug nhanh để test:
+
 ```bash
 cd android
 ./gradlew assembleDebug

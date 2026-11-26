@@ -6,7 +6,8 @@ export default function ProfileScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>Hồ sơ & Cài đặt</Text>
       <Text style={styles.subtitle}>
-        Sẵn sàng triển khai Thông số cơ thể (BMI/BMR/TDEE), Gemini API Key và Cài đặt Nhắc nhở.
+        Sẵn sàng triển khai Thông số cơ thể (BMI/BMR/TDEE), Gemini API Key và Cài đặt Nhắc
+        nhở.
       </Text>
     </View>
   );

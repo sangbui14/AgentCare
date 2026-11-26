@@ -1,17 +1,8 @@
 export type BiologicalSex = 'male' | 'female';
 
-export type ActivityLevel =
-  | 'sedentary'
-  | 'light'
-  | 'moderate'
-  | 'active'
-  | 'very_active';
+export type ActivityLevel = 'sedentary' | 'light' | 'moderate' | 'active' | 'very_active';
 
-export type HealthGoal =
-  | 'wellness'
-  | 'fat_loss'
-  | 'muscle_gain'
-  | 'recovery';
+export type HealthGoal = 'wellness' | 'fat_loss' | 'muscle_gain' | 'recovery';
 
 export interface UserProfile {
   id: string;
@@ -49,8 +40,8 @@ export interface ProtocolItem {
   id: string;
   name: string;
   dosage: string;
-  timeOfDay: string;        // e.g., "07:30", "12:30", "21:00"
-  timingNote: string;       // e.g., "Sau ăn sáng"
+  timeOfDay: string; // e.g., "07:30", "12:30", "21:00"
+  timingNote: string; // e.g., "Sau ăn sáng"
   interactionNote?: string;
   reminderEnabled: boolean;
   notificationId?: string;
@@ -70,21 +61,21 @@ export interface ProtocolCheckLog {
   id: string;
   protocolId: string;
   itemId: string;
-  date: string;             // YYYY-MM-DD
+  date: string; // YYYY-MM-DD
   completed: boolean;
   completedAt?: string;
 }
 
 export interface MicronutrientItem {
-  name: string;             // e.g., "Vitamin C", "Sắt", "Magie"
+  name: string; // e.g., "Vitamin C", "Sắt", "Magie"
   amount: number;
-  unit: string;             // e.g., "mg", "mcg", "IU"
+  unit: string; // e.g., "mg", "mcg", "IU"
   dailyValuePercent: number;
 }
 
 export interface MealLog {
   id: string;
-  date: string;             // YYYY-MM-DD
+  date: string; // YYYY-MM-DD
   mealType: 'breakfast' | 'lunch' | 'dinner' | 'snack';
   description: string;
   imageUri?: string;

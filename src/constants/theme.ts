@@ -2,10 +2,10 @@
  * AgentCare Design System — Health & Wellness Palette
  */
 export const COLORS = {
-  primary: '#0D9488',       // Medical Teal
+  primary: '#0D9488', // Medical Teal
   primaryLight: '#CCFBF1',
   primaryDark: '#0F766E',
-  background: '#F8FAFC',    // Clean Slate Light
+  background: '#F8FAFC', // Clean Slate Light
   surface: '#FFFFFF',
   surfaceAlt: '#F1F5F9',
   text: '#0F172A',
@@ -17,10 +17,10 @@ export const COLORS = {
   danger: '#EF4444',
   info: '#3B82F6',
   // Macro & nutrient accents
-  protein: '#3B82F6',       // Blue
-  carbs: '#F59E0B',         // Amber
-  fat: '#8B5CF6',           // Purple
-  fiber: '#10B981',         // Emerald
+  protein: '#3B82F6', // Blue
+  carbs: '#F59E0B', // Amber
+  fat: '#8B5CF6', // Purple
+  fiber: '#10B981', // Emerald
 } as const;
 
 export const SPACING = {

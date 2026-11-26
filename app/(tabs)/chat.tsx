@@ -6,7 +6,8 @@ export default function ChatScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>Chuyên gia AI Dinh dưỡng</Text>
       <Text style={styles.subtitle}>
-        Lưu ý: Thông tin chỉ mang tính tham khảo dinh dưỡng và lối sống, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.
+        Lưu ý: Thông tin chỉ mang tính tham khảo dinh dưỡng và lối sống, không thay thế
+        chẩn đoán hay đơn thuốc của bác sĩ.
       </Text>
     </View>
   );
